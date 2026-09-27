@@ -126,7 +126,7 @@ html {
   padding: 10px;
   color: #d36c6c;
   font-size: 26px;
-  font-family: sans-serif;
+  font-family: var(--font-body);
   display: flex;
   justify-content: space-between;
 }
@@ -215,7 +215,7 @@ html {
 }
 
 #viewEventModal {
-  font-family: sans-serif;
+  font-family: var(--font-body);
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
@@ -237,7 +237,7 @@ html {
 
 #eventText {
   font-size: 14px;
-  font-family: sans-serif;
+  font-family: var(--font-body);
 }
 
 #container-schedule {
@@ -253,7 +253,7 @@ html {
   padding: 10px;
   color: #d36c6c;
   font-size: 26px;
-  font-family: sans-serif;
+  font-family: var(--font-body);
   display: flex;
   justify-content: space-between;
 }
@@ -287,7 +287,7 @@ html {
 }
 
 .schedule-body button:hover {
-  background-color: #ffa600a7;
+  background-color: rgba(255, 69, 0, 0.65);
   transform: translateY(-2px);
   box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
 }
@@ -386,7 +386,7 @@ html {
   align-items: center;
   justify-content: center;
   height: auto;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-body);
   position: relative;
 }
 
@@ -545,7 +545,7 @@ html {
   color: #333;
   margin-bottom: 20px;
   font-weight: 600;
-  font-family: sans-serif;
+  font-family: var(--font-body);
 }
 
 /* END Section DRIVE */

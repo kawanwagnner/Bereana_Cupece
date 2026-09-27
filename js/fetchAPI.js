@@ -1,50 +1,41 @@
+// Formulário de contato: abre o app de e-mail do visitante com a mensagem pronta.
+const CONTACT_EMAIL = "bereanacupece@gmail.com";
+
 document.getElementById("contactForm").addEventListener("submit", function (e) {
-  e.preventDefault(); // Evita o envio padrão do formulário
+  e.preventDefault();
 
-  const nome = document.getElementById("name").value;
-  const email = document.getElementById("email").value;
-  const cell = document.getElementById("phone").value;
-  const assunto = document.getElementById("subject").value;
-  const msg = document.getElementById("message").value;
+  const nome = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const cell = document.getElementById("phone").value.trim();
+  const assunto = document.getElementById("subject").value.trim();
+  const msg = document.getElementById("message").value.trim();
 
-  const data = { nome, email, cell, assunto, msg };
-
-  fetch("http://localhost:8080/api/message/", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(data),
-  })
-    .then((response) =>
-      response.json().then((data) => ({ status: response.status, body: data }))
-    )
-    .then(({ status, body }) => {
-      if (status === 400) {
-        // Exibe a mensagem de erro do Joi
-        Swal.fire({
-          icon: "error",
-          title: "Erro de Validação",
-          text: body.msg, // Mensagem específica de validação
-        });
-      } else if (status === 200) {
-        // Exibe a mensagem de sucesso
-        Swal.fire({
-          icon: "success",
-          title: "Sucesso!",
-          text: body.msg, // Mensagem de sucesso
-        }).then(() => {
-          // Limpa os campos do formulário após a confirmação
-          document.getElementById("contactForm").reset();
-        });
-      }
-    })
-    .catch((error) => {
-      console.error("Erro:", error);
-      Swal.fire({
-        icon: "error",
-        title: "Erro de Sistema",
-        text: "Houve um erro no servidor. O suporte já foi acionado.",
-      });
+  if (!nome || !msg) {
+    Swal.fire({
+      icon: "warning",
+      title: "Quase lá!",
+      text: "Preencha pelo menos seu nome e a mensagem.",
+      confirmButtonColor: "#ff4500",
     });
+    return;
+  }
+
+  const contato = [`Nome: ${nome}`];
+  if (email) contato.push(`E-mail: ${email}`);
+  if (cell) contato.push(`Celular: ${cell}`);
+  const corpo = [msg, "", "---", ...contato].join("\n");
+
+  const titulo = assunto || `Mensagem pelo site - ${nome}`;
+
+  window.location.href =
+    `mailto:${CONTACT_EMAIL}` +
+    `?subject=${encodeURIComponent(titulo)}` +
+    `&body=${encodeURIComponent(corpo)}`;
+
+  Swal.fire({
+    icon: "success",
+    title: "Abrindo seu e-mail",
+    text: `É só enviar a mensagem que já está pronta pra ${CONTACT_EMAIL}.`,
+    confirmButtonColor: "#ff4500",
+  }).then(() => document.getElementById("contactForm").reset());
 });
