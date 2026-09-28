@@ -2,10 +2,15 @@
 <html lang="pt-br">
   <head>
     <meta charset="utf-8" />
+    <!-- Caminhos a partir da raiz: a Vercel serve esta página em qualquer URL inexistente, inclusive /pasta/sub -->
+    <base href="/" />
     <title>404 Página não encontrada - Bereana Cupecê</title>
+    <!-- Favicon Bereana -->
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="" name="keywords" />
-    <meta content="" name="description" />
+    <meta name="robots" content="noindex" />
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -58,7 +63,7 @@
       <nav
         class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0"
       >
-        <a href="" class="navbar-brand p-0">
+        <a href="index.html" class="navbar-brand p-0">
           <h1
             class="text-primary-css logo flex-fill align-content-end justify-content-lg-around"
           >
@@ -93,8 +98,7 @@
                 <a href="feature.html" class="dropdown-item">Nosso Lema</a>
                 <!-- <a href="product.html" class="dropdown-item">Our Product</a> -->
                 <a href="team.html" class="dropdown-item">Nossos Líderes</a>
-                <a href="testimonial.html" class="dropdown-item">Cometários</a>
-                <a href="404.html" class="dropdown-item active">Página 404</a>
+                <a href="testimonial.html" class="dropdown-item">Comentários</a>
               </div>
             </div>
             <a href="contact.html" class="nav-item nav-link">Contato</a>
