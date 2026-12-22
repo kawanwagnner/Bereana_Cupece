@@ -42,6 +42,23 @@
     alvos.forEach(function (e) { olho.observe(e); });
   }
 
+  // Fitas aceleram junto com a rolagem e voltam ao normal sozinhas
+  var fitas = $$(".fita > div").map(function (d) { return d.getAnimations ? d.getAnimations()[0] : null; }).filter(Boolean);
+  if (fitas.length && !calmo) {
+    var ultimo = scrollY, ritmo = 1, solto = true;
+    var acalma = function () {
+      ritmo += (1 - ritmo) * 0.06;
+      if (ritmo < 1.02) { ritmo = 1; solto = true; }
+      fitas.forEach(function (a) { a.playbackRate = ritmo; });
+      if (!solto) requestAnimationFrame(acalma);
+    };
+    addEventListener("scroll", function () {
+      ritmo = Math.min(6, Math.max(ritmo, 1 + Math.abs(scrollY - ultimo) / 14));
+      ultimo = scrollY;
+      if (solto) { solto = false; requestAnimationFrame(acalma); }
+    }, { passive: true });
+  }
+
   // Celular do sistema: troca de tela sozinho
   var vistas = $$(".vista"), atual = 0;
   if (vistas.length && !calmo) setInterval(function () {
