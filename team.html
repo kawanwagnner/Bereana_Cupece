@@ -58,6 +58,8 @@
     <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet" />
     <link href="css/brand.css" rel="stylesheet" />
+    <link href="css/plus.css" rel="stylesheet" />
+    <script>document.documentElement.classList.add("js")</script>
   </head>
 
   <body>
@@ -119,6 +121,9 @@
                   >Nossos Líderes</a
                 >
                 <a href="testimonial.html" class="dropdown-item">Comentários</a>
+                <a href="index.html#ministerios" class="dropdown-item">Ministérios</a>
+                <a href="index.html#sistema" class="dropdown-item">Nosso Sistema</a>
+                <a href="por-que-nos-escolher.html" class="dropdown-item">Por que nos escolher</a>
               </div>
             </div>
             <a href="contact.html" class="nav-item nav-link">Contato</a>
@@ -198,195 +203,56 @@
     <!-- Modal Search End -->
 
     <!-- Team Start -->
-    <div class="container-fluid team pb-5">
-      <div class="container pb-5">
-        <div
-          class="text-center mx-auto pb-5 wow fadeInUp"
-          data-wow-delay="0.2s"
-          style="max-width: 800px"
-        >
-          <h4 class="text-uppercase text-primary-css">Nosso Líderes</h4>
-          <h1 class="display-3 text-capitalize mb-3">Que fazem a Diferença</h1>
+    <section class="secao" id="lideres">
+      <div class="container">
+        <div class="topo-secao">
+          <p class="rotulo rv">Nossos Líderes</p>
+          <h2 class="display-3" data-palavras>Que fazem a diferença</h2>
         </div>
-        <div class="row g-4">
-          <div
-            class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp"
-            data-wow-delay="0.2s"
-          >
-            <div class="team-item p-4">
-              <div class="team-inner rounded">
-                <div class="team-img">
-                  <img
-                    src="img/lele.png"
-                    class="img-fluid rounded-top w-100"
-                    alt="Image"
-                  />
-                  <div class="team-share">
-                    <a
-                      class="btn btn-secondary-css btn-md-square rounded-pill text-white mx-1"
-                      ><i class="fas fa-share-alt"></i
-                    ></a>
-                  </div>
-                  <div class="team-icon rounded-pill py-2 px-2">
-                    <a
-                      class="btn btn-secondary-css btn-sm-square rounded-pill me-1"
-                      href="https://www.instagram.com/leandro.alvesdecastro/"
-                      target="_blank"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-                <div class="bg-light rounded-bottom text-center py-4">
-                  <h4 class="mb-3">Leando Alves - lelê</h4>
-                  <p class="mb-0">Comunhão: Pastor &</p>
-                  <p class="mb-0">Líder de Louvor</p>
-                </div>
+        <div class="lideres">
+            <article class="lider rv" style="--d: 0ms; --pos: 50% 20%">
+              <img src="img/lideres/leandro.webp" alt="Pastor Leandro Alves pregando na Bereana Cupecê" loading="lazy" />
+              <a class="insta" href="https://www.instagram.com/leandro.alvesdecastro/" target="_blank" rel="noopener" aria-label="Instagram de Leandro Alves (Lelê)"><i class="fab fa-instagram"></i></a>
+              <div class="lider-info">
+                <h3>Leandro Alves (Lelê)</h3>
+                <p class="cargo">Pastor e líder de louvor</p>
               </div>
-            </div>
-          </div>
-          <div
-            class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp"
-            data-wow-delay="0.2s"
-          >
-            <div class="team-item p-4">
-              <div class="team-inner rounded">
-                <div class="team-img">
-                  <img
-                    src="img/mp.png"
-                    class="img-fluid rounded-top w-100"
-                    alt="Image"
-                  />
-                  <div class="team-share">
-                    <a
-                      class="btn btn-secondary-css btn-md-square rounded-pill text-white mx-1"
-                      ><i class="fas fa-share-alt"></i
-                    ></a>
-                  </div>
-                  <div class="team-icon rounded-pill py-2 px-2">
-                    <a
-                      class="btn btn-secondary-css btn-sm-square rounded-pill me-1"
-                      href="https://www.instagram.com/omarcosdagalera/"
-                      target="_blank"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-                <div class="bg-light rounded-bottom text-center py-4">
-                  <h4 class="mb-3">Tio Marquinhos</h4>
-                  <p class="mb-0">Educação: Líder dos Jovens &</p>
-                  <p class="mb-0">Presbítero</p>
-                </div>
+            </article>
+            <article class="lider rv" style="--d: 90ms; --pos: 62% 30%">
+              <img src="img/lideres/marquinhos.webp" alt="Tio Marquinhos pregando na Bereana Cupecê" loading="lazy" />
+              <a class="insta" href="https://www.instagram.com/omarcosdagalera/" target="_blank" rel="noopener" aria-label="Instagram de Tio Marquinhos"><i class="fab fa-instagram"></i></a>
+              <div class="lider-info">
+                <h3>Tio Marquinhos</h3>
+                <p class="cargo">Presbítero e líder dos jovens</p>
               </div>
-            </div>
-          </div>
-          <div
-            class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp"
-            data-wow-delay="0.4s"
-          >
-            <div class="team-item p-4">
-              <div class="team-inner rounded">
-                <div class="team-img">
-                  <img
-                    src="img/dani.png"
-                    class="img-fluid rounded-top w-100"
-                    alt="Image"
-                  />
-                  <div class="team-share">
-                    <a
-                      class="btn btn-secondary-css btn-md-square rounded-pill text-white mx-1"
-                      ><i class="fas fa-share-alt"></i
-                    ></a>
-                  </div>
-                  <div class="team-icon rounded-pill py-2 px-2">
-                    <a
-                      class="btn btn-secondary-css btn-sm-square rounded-pill me-1"
-                      href="https://www.instagram.com/danyzerga/"
-                      target="_blank"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-                <div class="bg-light rounded-bottom text-center py-4">
-                  <h4 class="mb-3">Daniella Castro</h4>
-                  <p class="mb-0">Administração: Tesoureira &</p>
-                  <p class="mb-0">Pastora</p>
-                </div>
+            </article>
+            <article class="lider rv" style="--d: 180ms">
+              <img src="img/lideres/dani.webp" alt="Daniella Castro" loading="lazy" />
+              <a class="insta" href="https://www.instagram.com/danyzerga/" target="_blank" rel="noopener" aria-label="Instagram de Daniella Castro"><i class="fab fa-instagram"></i></a>
+              <div class="lider-info">
+                <h3>Daniella Castro</h3>
+                <p class="cargo">Pastora e tesoureira</p>
               </div>
-            </div>
-          </div>
-          <div
-            class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp"
-            data-wow-delay="0.6s"
-          >
-            <div class="team-item p-4">
-              <div class="team-inner rounded">
-                <div class="team-img">
-                  <img
-                    src="img/tata.png"
-                    class="img-fluid rounded-top w-100"
-                    alt="Image"
-                  />
-                  <div class="team-share">
-                    <a
-                      class="btn btn-secondary-css btn-md-square rounded-pill text-white mx-1"
-                      ><i class="fas fa-share-alt"></i
-                    ></a>
-                  </div>
-                  <div class="team-icon rounded-pill py-2 px-2">
-                    <a
-                      class="btn btn-secondary-css btn-sm-square rounded-pill me-1"
-                      href="https://www.instagram.com/talitazamparo/"
-                      target="_blank"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-                <div class="bg-light rounded-bottom text-center py-4">
-                  <h4 class="mb-3">Talita Zamparo - Tatá</h4>
-                  <p class="mb-0">Arte: Líder de Dança & Teatro &</p>
-                  <p class="mb-0">Missionária</p>
-                </div>
+            </article>
+            <article class="lider rv" style="--d: 270ms">
+              <img src="img/lideres/tata.webp" alt="Talita Zamparo, a Tatá" loading="lazy" />
+              <a class="insta" href="https://www.instagram.com/talitazamparo/" target="_blank" rel="noopener" aria-label="Instagram de Talita Zamparo (Tatá)"><i class="fab fa-instagram"></i></a>
+              <div class="lider-info">
+                <h3>Talita Zamparo (Tatá)</h3>
+                <p class="cargo">Missionária e líder de dança e teatro</p>
               </div>
-            </div>
-          </div>
-          <div
-            class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp mx-auto"
-            data-wow-delay="0.8s"
-          >
-            <div class="team-item p-4">
-              <div class="team-inner rounded">
-                <div class="team-img">
-                  <img
-                    src="img/marcela.png"
-                    class="img-fluid rounded-top w-100"
-                    alt="Image"
-                  />
-                  <div class="team-share">
-                    <a
-                      class="btn btn-secondary-css btn-md-square rounded-pill text-white mx-1"
-                      ><i class="fas fa-share-alt"></i
-                    ></a>
-                  </div>
-                  <div class="team-icon rounded-pill py-2 px-2">
-                    <a
-                      class="btn btn-secondary-css btn-sm-square rounded-pill me-1"
-                      href="https://www.instagram.com/marcelasp0180/"
-                      target="_blank"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                  </div>
-                </div>
-                <div class="bg-light rounded-bottom text-center py-4">
-                  <h4 class="mb-3">Marcela de Souza</h4>
-                  <p class="mb-0">Bereana no Lar: Líder de Células</p>
-                  <p class="mb-0">& Diaconisa</p>
-                </div>
+            </article>
+            <article class="lider rv" style="--d: 360ms">
+              <img src="img/lideres/marcela.webp" alt="Marcela de Souza" loading="lazy" />
+              <a class="insta" href="https://www.instagram.com/marcelasp0180/" target="_blank" rel="noopener" aria-label="Instagram de Marcela de Souza"><i class="fab fa-instagram"></i></a>
+              <div class="lider-info">
+                <h3>Marcela de Souza</h3>
+                <p class="cargo">Diaconisa e líder de células</p>
               </div>
-            </div>
-          </div>
+            </article>
         </div>
       </div>
-    </div>
+    </section>
     <!-- Team End -->
 
     <!-- Footer Start -->
@@ -454,15 +320,9 @@
           <div class="col-md-6 col-lg-6 col-xl-3">
             <div class="footer-item d-flex flex-column">
               <h4 class="text-white mb-4">Sobre Nós</h4>
-              <a href="https://www.instagram.com/bereanacupece/" target="_blank"
-                ><i class="fas fa-angle-right me-2"></i> Por que nos escolher</a
-              >
-              <a href="https://www.instagram.com/bereanacupece/" target="_blank"
-                ><i class="fas fa-angle-right me-2"></i> Contate-nos</a
-              >
-              <a href="https://www.instagram.com/bereanacupece/" target="_blank"
-                ><i class="fas fa-angle-right me-2"></i> Termos & Condições</a
-              >
+              <a href="por-que-nos-escolher.html"><i class="fas fa-angle-right me-2"></i> Por que nos escolher</a>
+              <a href="contact.html"><i class="fas fa-angle-right me-2"></i> Contate-nos</a>
+              <a href="termos.html"><i class="fas fa-angle-right me-2"></i> Termos & Condições</a>
             </div>
           </div>
           <div class="col-md-6 col-lg-6 col-xl-3">
@@ -546,5 +406,6 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+    <script src="js/plus.js" defer></script>
   </body>
 </html>
