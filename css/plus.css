@@ -160,3 +160,5 @@
   .carousel-header .carousel-item > img, .fita > div, .fita img, .brilho, .fone, .cal-caixa, .cal-dias span, .bg-breadcrumb { animation: none !important; }
   .hero-brasas { display: none; }
 }
+@media (min-width: 576px) and (max-width: 991.98px) { .min.mid { grid-row: span 2; } }
+@media (max-width: 575.98px) { .min.mid { grid-column: span 2; } }
